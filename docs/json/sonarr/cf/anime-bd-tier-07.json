@@ -214,6 +214,15 @@
       }
     },
     {
+      "name": "HONE",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "\\b(HONE)\\b"
+      }
+    },
+    {
       "name": "iAHD",
       "implementation": "ReleaseTitleSpecification",
       "negate": false,
